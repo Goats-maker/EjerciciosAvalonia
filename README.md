@@ -92,47 +92,43 @@ Sistema para reportar incidencias municipales.
 
 ---
 
-## Requisitos
+## Instrucciones para compilar y ejecutar
 
-* .NET SDK 8.0 o superior
-* Visual Studio 2022 / Visual Studio Code / JetBrains Rider
-* Avalonia UI
+### Requisitos previos
 
----
+* .NET SDK 8.0 o superior.
+* Visual Studio 2022, Visual Studio Code o JetBrains Rider.
+* Avalonia UI.
 
-## Instrucciones para compilar
+### Pasos
 
-### 1. Clonar el repositorio
-
-```bash
-git clone https://github.com/usuario/repositorio.git
-```
-
-### 2. Entrar al proyecto
-
-```bash
-cd NombreDelProyecto
-```
-
-### 3. Restaurar dependencias
+1. Abrir la solución (.sln) en Visual Studio 2022.
+2. Esperar a que se restauren los paquetes NuGet automáticamente.
+3. Si es necesario, ejecutar:
 
 ```bash
 dotnet restore
 ```
 
-### 4. Compilar
+4. Compilar la solución:
 
 ```bash
 dotnet build
 ```
 
-### 5. Ejecutar
+5. Ejecutar el proyecto presionando **F5** o utilizando:
 
 ```bash
 dotnet run
 ```
 
----
+### Configuración utilizada
+
+* Framework: .NET 10
+* Interfaz gráfica: Avalonia UI
+* Lenguaje: C#
+* Arquitectura: MVVM
+
 
 ## Estructura del proyecto
 
