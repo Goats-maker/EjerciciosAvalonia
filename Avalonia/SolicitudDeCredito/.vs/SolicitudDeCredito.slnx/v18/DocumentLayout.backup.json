@@ -1,0 +1,65 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\cjfac\\source\\repos\\SolicitudDeCredito\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DE9FECFD-768A-418A-9DDE-694EA75FBA61}|SolicitudDeCredito\\SolicitudDeCredito.csproj|c:\\users\\cjfac\\source\\repos\\solicituddecredito\\solicituddecredito\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE9FECFD-768A-418A-9DDE-694EA75FBA61}|SolicitudDeCredito\\SolicitudDeCredito.csproj|solutionrelative:solicituddecredito\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE9FECFD-768A-418A-9DDE-694EA75FBA61}|SolicitudDeCredito\\SolicitudDeCredito.csproj|c:\\users\\cjfac\\source\\repos\\solicituddecredito\\solicituddecredito\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{DE9FECFD-768A-418A-9DDE-694EA75FBA61}|SolicitudDeCredito\\SolicitudDeCredito.csproj|solutionrelative:solicituddecredito\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\cjfac\\source\\repos\\SolicitudDeCredito\\SolicitudDeCredito\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "SolicitudDeCredito\\MainWindow.axaml",
+              "ToolTip": "C:\\Users\\cjfac\\source\\repos\\SolicitudDeCredito\\SolicitudDeCredito\\MainWindow.axaml",
+              "RelativeToolTip": "SolicitudDeCredito\\MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-18T20:23:54.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\cjfac\\source\\repos\\SolicitudDeCredito\\SolicitudDeCredito\\MainWindow.axaml.cs",
+              "RelativeDocumentMoniker": "SolicitudDeCredito\\MainWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\cjfac\\source\\repos\\SolicitudDeCredito\\SolicitudDeCredito\\MainWindow.axaml.cs",
+              "RelativeToolTip": "SolicitudDeCredito\\MainWindow.axaml.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAIwF4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T20:23:49.24Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
